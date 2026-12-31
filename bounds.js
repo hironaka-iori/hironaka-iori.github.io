@@ -2,7 +2,7 @@
 (() => {
   const local = new URL('bounds.json', document.currentScript.src);
   const source = location.hostname.endsWith('.chatgpt.site')
-    ? 'https://raw.githubusercontent.com/hironaka-iori/hironaka.iori/main/bounds.json'
+    ? 'https://raw.githubusercontent.com/hironaka-iori/hironaka-iori.github.io/main/bounds.json'
     : local;
   const result = document.getElementById('bound');
   const label = document.getElementById('bound-label');
