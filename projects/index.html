@@ -1,16 +1,64 @@
 <!doctype html>
-<html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#08051e">
-<title>Projects · Iori Hironaka</title>
-<meta name="description" content="Snake-in-the-Box in nine dimensions and the latest reported bounds.">
-<link rel="icon" type="image/svg+xml" sizes="any" href="../blank-v5.svg"><link rel="preload" href="../jersey.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="../ngc602.jpg" as="image"><link rel="stylesheet" href="../math/katex.min.css"><link rel="stylesheet" href="../style.css">
-<script defer src="../math/katex.min.js"></script><script defer src="../bounds.js"></script>
-</head><body id="top" class="projects">
-<div class="scenery" aria-hidden="true"></div>
-<header><nav aria-label="Main"><a href="../">Home</a><a href="../about/">About</a><a href="../projects/" aria-current="page">Projects</a></nav></header>
-<main><div class="intro"><div class="eyebrow"><svg viewBox="0 0 12 12" aria-hidden="true" class="sparkle"><path d="M5 0h2v3h2v2h3v2H9v2H7v3H5V9H3V7H0V5h3V3h2Z"/></svg> Projects</div><h1>Snake-in-the-Box</h1>
-<p>How long can a path through a nine-dimensional cube be if it never revisits a vertex and only consecutive vertices are neighbours?</p>
-<div class="result"><span id="bound-label">Reported bounds</span>
-<div class="bound" id="bound" aria-live="polite" aria-labelledby="bound-label"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>191</mn><mo>≤</mo><mi>a</mi><mo stretchy="false">(</mo><mn>9</mn><mo stretchy="false">)</mo><mo>≤</mo><mn>209</mn></mrow><annotation encoding="application/x-tex">191\leq a(9)\leq 209</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7804em;vertical-align:-0.136em;"></span><span class="mord">191</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">a</span><span class="mopen">(</span><span class="mord">9</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">209</span></span></span></span></div></div></div></main>
-<footer><a href="https://esahubble.org/images/ngc602/">NGC 602</a><span>X-ray: NASA/CXC/Univ.Potsdam/L.Oskinova et al; Optical: ESA, NASA/STScI; Infrared: NASA/JPL-Caltech</span><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></footer>
-</body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects · Iori Hironaka</title>
+  <meta name="description" content="Research summaries on induced paths in the nine-dimensional cube and restrictions on the prime factors of coprime amicable pairs.">
+  <link rel="icon" href="../blank-v5.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../math/katex.min.css">
+  <link rel="stylesheet" href="../style.css">
+  <script defer src="../math/katex.min.js"></script>
+  <script defer src="../bounds.js"></script>
+</head>
+<body>
+  <header>
+    <nav aria-label="Main">
+      <a class="name" href="../">Iori Hironaka</a>
+      <a href="../#projects">Projects</a>
+      <a href="../#miscellaneous">Miscellaneous</a>
+    </nav>
+  </header>
+
+  <main class="research">
+    <h1>Projects</h1>
+
+    <article id="snake-in-the-box">
+      <h2>Snake-in-the-box in nine dimensions</h2>
+      <figure>
+        <img src="../images/snake.webp" width="1728" height="972" alt="A ten-edge path with a white vertex marking the fifth step.">
+        <figcaption>The first ten steps of a 191-edge snake from <a href="https://arxiv.org/abs/2607.15270">Orland et al., Appendix E</a>. The white point marks the end of step five.</figcaption>
+      </figure>
+      <div class="prose">
+        <p>The nine-dimensional cube has 512 vertices, one for each string of nine bits. Two vertices are neighbours if their strings differ in exactly one place.</p>
+        <p>A snake is a path that never repeats a vertex. Only consecutive vertices on the path may be neighbours. I write <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>a</mi><mo stretchy="false">(</mo><mn>9</mn><mo stretchy="false">)</mo></mrow><annotation encoding="application/x-tex">a(9)</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">a</span><span class="mopen">(</span><span class="mord">9</span><span class="mclose">)</span></span></span></span> for the maximum number of edges a snake can have in this cube.</p>
+        <div class="result">
+          <span id="bound-label">Reported bounds</span>
+          <div id="bound" aria-live="polite" aria-labelledby="bound-label"><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mn>191</mn><mo>≤</mo><mi>a</mi><mo stretchy="false">(</mo><mn>9</mn><mo stretchy="false">)</mo><mo>≤</mo><mn>209</mn></mrow><annotation encoding="application/x-tex">191 \leq a(9) \leq 209</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.7804em;vertical-align:-0.136em;"></span><span class="mord">191</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal">a</span><span class="mopen">(</span><span class="mord">9</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">≤</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">209</span></span></span></span></div>
+        </div>
+        <p>Each of the <a href="https://github.com/Math-AI-Caltech/Snake-in-the-Box">131 published snakes of length 191</a> visits 192 vertices. How many of those vertices could a longer snake keep? My computations indicate that it could keep at most 180 from any one example, even if it visited them in a different order.</p>
+        <p>The upper bound depends on searches that still need independent verification. Whether a snake can reach 192 edges remains open.</p>
+      </div>
+    </article>
+
+    <article id="coprime-amicable-pairs">
+      <h2>Coprime amicable pairs</h2>
+      <figure>
+        <img src="../images/amicable.webp" width="1728" height="972" alt="Twenty-two circles pass through two red points representing 1,184 and 1,210.">
+        <figcaption>The red points represent 1,184 and 1,210. The 11 circles centred above the points correspond to the proper divisors of 1,184. The 11 centred below correspond to those of 1,210.</figcaption>
+      </figure>
+      <div class="prose">
+        <p>The proper divisors of a number are its positive divisors other than itself. Those of 1,184 add up to 1,210, and those of 1,210 add up to 1,184. That makes them an amicable pair.</p>
+        <p>Both numbers are even. Could an amicable pair have no prime factor in common? In 1917, <a href="https://arxiv.org/abs/1711.06847">Otto Gmelin conjectured</a> that every amicable pair shares a factor greater than one.</p>
+        <p>I study the prime factors a counterexample would need. For an amicable pair <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>m</mi></mrow><annotation encoding="application/x-tex">m</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">m</span></span></span></span> and <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>n</mi></mrow><annotation encoding="application/x-tex">n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span>, including each number among its own divisors gives the same sum for both.</p>
+        <div class="result">
+          <span>Sum of divisors</span>
+          <div><span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo stretchy="false">(</mo><mi>m</mi><mo stretchy="false">)</mo><mo>=</mo><mi>σ</mi><mo stretchy="false">(</mo><mi>n</mi><mo stretchy="false">)</mo><mo>=</mo><mi>m</mi><mo>+</mo><mi>n</mi></mrow><annotation encoding="application/x-tex">\sigma(m) = \sigma(n) = m+n</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">σ</span><span class="mopen">(</span><span class="mord mathnormal">m</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">σ</span><span class="mopen">(</span><span class="mord mathnormal">n</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6667em;vertical-align:-0.0833em;"></span><span class="mord mathnormal">m</span><span class="mspace" style="margin-right:0.2222em;"></span><span class="mbin">+</span><span class="mspace" style="margin-right:0.2222em;"></span></span><span class="base"><span class="strut" style="height:0.4306em;"></span><span class="mord mathnormal">n</span></span></span></span></div>
+        </div>
+        <p>For example, if 9 is the highest power of 3 dividing one member, its divisor sum is a multiple of 13 because <span class="katex"><span class="katex-mathml"><math xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mrow><mi>σ</mi><mo stretchy="false">(</mo><mn>9</mn><mo stretchy="false">)</mo><mo>=</mo><mn>13</mn></mrow><annotation encoding="application/x-tex">\sigma(9) = 13</annotation></semantics></math></span><span class="katex-html" aria-hidden="true"><span class="base"><span class="strut" style="height:1em;vertical-align:-0.25em;"></span><span class="mord mathnormal" style="margin-right:0.03588em;">σ</span><span class="mopen">(</span><span class="mord">9</span><span class="mclose">)</span><span class="mspace" style="margin-right:0.2778em;"></span><span class="mrel">=</span><span class="mspace" style="margin-right:0.2778em;"></span></span><span class="base"><span class="strut" style="height:0.6444em;"></span><span class="mord">13</span></span></span></span>. In a coprime pair, this rules out 13 as a factor of either number.</p>
+        <p>My computations indicate that the product of a coprime amicable pair would need at least 23 distinct prime factors. Whether such a pair exists remains open.</p>
+      </div>
+    </article>
+  </main>
+</body>
+</html>
